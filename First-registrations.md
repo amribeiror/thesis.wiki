@@ -15,4 +15,4 @@ Download Private Key File (done)  Download X.509 Certificate (done)
 
 I'm following this instructions: https://paulstamatiou.com/how-to-getting-started-with-amazon-ec2/
 
-installed: sudo -H pip awcli
+installed: sudo -H pip install awcli
