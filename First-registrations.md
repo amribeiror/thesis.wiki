@@ -6,3 +6,13 @@ Welcome to the thesis wiki!
 This page describes how to use the publicly available SUPERFAMILY image on Amazon Elastic Compute Cloud (EC2) to run our pipeline for assigning protein domains: http://supfam.org/SUPERFAMILY/cloud_image.htm
 
 "To have access to our publicly available image you first need to create a account at Amazon Web Service (AWS)." doing that now :)
+
+**update 3**
+You have successfully created a new X509 Certificate.
+Please download your private key file and certificate now. You will not be able to retrieve your certificate and private key later.
+For your protection, store your private key file and certificate securely and do not share them.
+Download Private Key File (done)  Download X.509 Certificate (done)
+
+I'm following this instructions: https://paulstamatiou.com/how-to-getting-started-with-amazon-ec2/
+
+installed: sudo -H pip awcli
